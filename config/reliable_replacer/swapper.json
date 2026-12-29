@@ -1,0 +1,6 @@
+{
+  "swapper": {
+    "sm:pale_stone": "minecraft:stone",
+    "minecraft:furnace": "minecraft:blast_furnace"
+  }
+}

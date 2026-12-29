@@ -1,0 +1,141 @@
+{
+  // -----------------------------------------------------------
+  //              Item Obliterator by ElocinDev
+  // -----------------------------------------------------------
+  //  
+  // How to add items?
+  //   - They are json strings, so you need to separate each
+  //     entry with a comma, except the last
+  //   - If you start an entry with !, it will be treated as a regular expression
+  //     Example: "!minecraft:.*_sword" to disable all swords
+  //  
+  // -----------------------------------------------------------
+  // Do not touch this
+  "configVersion": 2,
+  // -----------------------------------------------------------
+  // Items here will be unusable completely
+  //    Example: minecraft:diamond
+  "blacklisted_items": [
+
+    "minecraft:iron_sword",
+    "minecraft:iron_pickaxe",
+    "minecraft:iron_axe",
+    "minecraft:iron_shovel",
+    "minecraft:iron_helmet",
+    "minecraft:iron_chestplate",
+    "minecraft:iron_leggings",
+    "minecraft:iron_boots",
+
+    "minecraft:gold_sword",
+    "minecraft:gold_pickaxe",
+    "minecraft:gold_axe",
+    "minecraft:gold_shovel",
+    "minecraft:gold_helmet",
+    "minecraft:gold_chestplate",
+    "minecraft:gold_leggings",
+    "minecraft:gold_boots",
+
+    "minecraft:chainmail_helmet",
+    "minecraft:chainmail_chestplate",
+    "minecraft:chainmail_leggings",
+    "minecraft:chainmail_boots",
+
+    "minecraft:diamond_sword",
+    "minecraft:diamond_pickaxe",
+    "minecraft:diamond_axe",
+    "minecraft:diamond_shovel",
+    "minecraft:diamond_helmet",
+    "minecraft:diamond_chestplate",
+    "minecraft:diamond_leggings",
+    "minecraft:diamond_boots",
+
+    "sm:cobalt_pickaxe",
+    "sm:cobalt_axe",
+    "sm:cobalt_shovel",
+    "sm:cobalt_sword",
+    "sm:cobalt_helmet",
+    "sm:cobalt_chestplate",
+    "sm:cobalt_leggings",
+    "sm:cobalt_boots",
+
+    "sm:darkmetal_axe",
+    "sm:darkmetal_pickaxe",
+    "sm:darkmetal_shovel",
+    "sm:darkmetal_sword",
+    "sm:darkmetal_helmet",
+    "sm:darkmetal_chestplate",
+    "sm:darkmetal_leggings",
+    "sm:darkmetal_boots",
+
+    "sm:vibranium_axe",
+    "sm:vibranium_pickaxe",
+    "sm:vibranium_sword",
+    "sm:vibranium_shovel",
+    "sm:vibranium_helmet",
+    "sm:vibranium_chestplate",
+    "sm:vibranium_leggings",
+    "sm:vibranium_boots",
+
+    "sm:opal_axe",
+    "sm:opal_pickaxe", 
+    "sm:opal_shovel",
+    "sm:opal_sword",
+    "sm:opal_helmet",
+    "sm:opal_chestplate",
+    "sm:opal_leggings",
+    "sm:opal_boots",
+
+    "sm:black_opal_axe",
+    "sm:black_opal_pickaxe",
+    "sm:black_opal_shovel",
+    "sm:black_opal_sword",
+    "sm:black_opal_helmet",
+    "sm:black_opal_chestplate",
+    "sm:black_opal_leggings",
+    "sm:black_opal_boots",
+
+    "sm:ruby",
+
+    "minecraft:furnace",
+
+    "endrem:rogue_eye",
+    "endrem:guardian_eye",
+    "endrem:wither_eye"
+
+
+  ],
+  // -----------------------------------------------------------
+  // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.
+  // Use with caution! This is a very expensive operation and can cause lag if you have a lot of items blacklisted.
+  // 	
+  // 	 Example to disable a regeneration potion: Potion:"minecraft:regeneration"
+  // 	
+  // 	 You can also use regular expressions by starting the value with !
+  "blacklisted_nbt": [],
+  // -----------------------------------------------------------
+  // Items here will not be able to be right-clicked (Interact)
+  //    Example: minecraft:apple
+  "only_disable_interactions": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // Items here will not be able to be used to attack
+  //    Example: minecraft:diamond_sword
+  "only_disable_attacks": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // Items here will get their recipes disabled
+  // Keep in mind this already is applied to blacklisted items
+  "only_disable_recipes": [
+    "examplemod:example_item"
+  ],
+  // -----------------------------------------------------------
+  // If true, the mod will use a hashset to handle the blacklisted items
+  // This is a more optimized approach only if you have a lot of items blacklisted (20 or more is recommended)
+  // If you just have a small amount of items blacklisted, keep this false
+  //  
+  // [!] Enabling this will disable all regular expressions
+  // [!] Does not apply to NBT, only item blacklist / interaction / attack
+  "use_hashmap_optimizations": false
+}

@@ -1,0 +1,106 @@
+<book title="Boundless Book of Knowledge" cover="gbook:covers/default" fontSize="1.0">
+
+  <include ref="gbook:xml/standard.xml" />
+
+  <!-- ============ COVER + INDEX ============ -->
+  <chapter>
+    <section>
+      <space height="33%" />
+      <p space="0" align="center" scale="2">Welcome</p>
+      <p space="0" align="center" scale="2">to</p>
+      <p space="0" align="center" scale="1.75">Boundless Odyssey</p>
+      <p space="6" align="center" scale="2">__________</p>
+      <p align="center" scale="1.5">by Chained Studios</p>
+    </section>
+    <section>
+      <page_title>
+        <title>Index</title>
+      </page_title>
+      <link ref="Intro" space="8">1. The First Page</link>
+      <link ref="body" space="8">2. The Road Ahead</link>
+      <link ref="tooldescr" indent="2" space="8">- The Forge and the Metals</link>
+      <link ref="toolprogression" indent="4" space="8">- The Ladder of Metals</link>
+      <link ref="dimensions" indent="2" space="8">- Doors Between Worlds</link>
+      <link ref="ExtraInfo" indent="2" space="8">- The Heart of Contentment</link>
+    </section>
+  </chapter>
+
+  <!-- ============ INTRODUCTION ============ -->
+  <chapter id="Intro">
+    <section>
+      <page_title>
+        <title>The First Page</title>
+      </page_title>
+      <p space="8">Welcome, traveler. Boundless Odyssey is a gentle sort of adventure, closer to a long harvest season than a race to the dragon. Every farm, every forge and every footprint will be yours.</p>
+      <p space="8">This book lights the first few lanterns and nothing more. Read what you need and wander off when you like, for there is no wrong way to walk this road.</p>
+      <link ref="tooldescr" align="center" space="8">The Forge and the Metals</link>
+      <link ref="dimensions" align="center" space="8">Doors Between Worlds</link>
+      <link ref="ExtraInfo" align="center" space="8">The Heart of Contentment</link>
+    </section>
+  </chapter>
+
+  <!-- ============ THE ROAD AHEAD ============ -->
+  <chapter id="body">
+    <section id="tooldescr">
+      <page_title>
+        <title>The Forge and the Metals</title>
+      </page_title>
+      <p space="8">Forget what you know of tools. Here, every pickaxe and blade must be earned, and the old ways have been torn up by the roots.</p>
+      <p space="8">Your road begins with humble Wood and ends in Enderite, a metal born of the End itself. Between them lie the ores of tin, copper, titanium and more, each waiting in the dark for someone stubborn enough to dig.</p>
+      <p space="8">You will find no furnace in this land. The sun god Ixia grew jealous of how hot it burned and took it back. In its place stand the Blast Furnace and the Alloy Forge, a great structure raised block by block.</p>
+      <p space="8">The Forge grows in three tiers: Brick, Basalt and Endstone. Each wakes a greater alloy, and each is bound to a different world, so your progress is locked behind the dimensions.</p>
+      <p space="8">Bronze and steel answer to the Brick Forge. Titanium and netherite answer to the Basalt Forge. Enderite answers only to the Endstone Forge.</p>
+      <p space="8">This is the order in which your tools will rise:</p>
+    </section>
+    <section id="toolprogression">
+      <title align="center">Wood</title>
+      <p align="center"><image src="minecraft:item/wooden_sword" tw="16" th="16" indent="4"/> <image src="minecraft:item/wooden_pickaxe" tw="16" th="16" indent="4"/> <image src="minecraft:item/wooden_axe" tw="16" th="16" indent="4"/> <image src="minecraft:item/wooden_shovel" tw="16" th="16" indent="4"/> <image src="minecraft:item/wooden_hoe" tw="16" th="16" indent="4"/></p>
+      <title align="center">Stone</title>
+      <p align="center"><image src="minecraft:item/stone_sword" tw="16" th="16" indent="4"/> <image src="minecraft:item/stone_pickaxe" tw="16" th="16" indent="4"/> <image src="minecraft:item/stone_axe" tw="16" th="16" indent="4"/> <image src="minecraft:item/stone_shovel" tw="16" th="16" indent="4"/> <image src="minecraft:item/stone_hoe" tw="16" th="16" indent="4"/></p>
+      <title align="center">Copper</title>
+      <p align="center"><image src="everythingcopper:item/copper_sword" tw="16" th="16" indent="4"/> <image src="everythingcopper:item/copper_pickaxe" tw="16" th="16" indent="4"/> <image src="everythingcopper:item/copper_axe" tw="16" th="16" indent="4"/> <image src="everythingcopper:item/copper_shovel" tw="16" th="16" indent="4"/> <image src="everythingcopper:item/copper_hoe" tw="16" th="16" indent="4"/></p>
+      <title align="center">Bronze</title>
+      <p align="center" space="0">Brick Forge</p>
+      <p align="center"><image src="sm:item/bronze_sword" tw="16" th="16" indent="4"/> <image src="sm:item/bronze_pickaxe" tw="16" th="16" indent="4"/> <image src="sm:item/bronze_axe" tw="16" th="16" indent="4"/> <image src="sm:item/bronze_shovel" tw="16" th="16" indent="4"/> <image src="sm:item/bronze_hoe" tw="16" th="16" indent="4"/></p>
+      <title align="center">Steel</title>
+      <p align="center" space="0">Brick Forge</p>
+      <p align="center"><image src="sm:item/steel_sword" tw="16" th="16" indent="4"/> <image src="sm:item/steel_pickaxe" tw="16" th="16" indent="4"/> <image src="sm:item/steel_axe" tw="16" th="16" indent="4"/> <image src="sm:item/steel_shovel" tw="16" th="16" indent="4"/> <image src="sm:item/steel_hoe" tw="16" th="16" indent="4"/></p>
+      <title align="center">Titanium</title>
+      <p align="center" space="0">Basalt Forge</p>
+      <p align="center"><image src="sm:item/titanium_sword" tw="16" th="16" indent="4"/> <image src="sm:item/titanium_pickaxe" tw="16" th="16" indent="4"/> <image src="sm:item/titanium_axe" tw="16" th="16" indent="4"/> <image src="sm:item/titanium_shovel" tw="16" th="16" indent="4"/> <image src="sm:item/titanium_hoe" tw="16" th="16" indent="4"/></p>
+      <title align="center">Netherite</title>
+      <p align="center" space="0">Basalt Forge</p>
+      <p align="center"><image src="minecraft:item/netherite_sword" tw="16" th="16" indent="4"/> <image src="minecraft:item/netherite_pickaxe" tw="16" th="16" indent="4"/> <image src="minecraft:item/netherite_axe" tw="16" th="16" indent="4"/> <image src="minecraft:item/netherite_shovel" tw="16" th="16" indent="4"/> <image src="minecraft:item/netherite_hoe" tw="16" th="16" indent="4"/></p>
+      <title align="center">Enderite</title>
+      <p align="center" space="0">Endstone Forge</p>
+      <p align="center"><image src="sm:item/enderite_sword" tw="16" th="16" indent="4"/> <image src="sm:item/enderite_pickaxe" tw="16" th="16" indent="4"/> <image src="sm:item/enderite_axe" tw="16" th="16" indent="4"/> <image src="sm:item/enderite_shovel" tw="16" th="16" indent="4"/> <image src="sm:item/enderite_hoe" tw="16" th="16" indent="4"/></p>
+    </section>
+    <section id="dimensions">
+      <page_title>
+        <title>Doors Between Worlds</title>
+      </page_title>
+      <p space="8">No door between worlds opens on its own now. Each dimension is sealed, and only those who earn their way will see what lies beyond.</p>
+      <title>The Nether</title>
+      <p space="8">The road to the Nether is no longer a simple frame of obsidian. You must roam the overworld, reading its biomes and ruins for artifacts, then bind them into a single relic: the Seal of the Underworld.</p>
+      <recipe type="crafting">
+        <recipe.result>
+          <stack item="nether_remastered:seal_of_the_underworld_item"/>
+        </recipe.result>
+      </recipe>
+      <title>The End</title>
+      <p space="8">The Eyes of the End have wills of their own. Long ago the archmages scattered them across the land, hidden within far-flung ruins, and with their power sealed away the mighty dragon of the End.</p>
+      <p space="8">Wander wide, find every Eye, face the guardians who stand in your way, and enjoy the journey.</p>
+      <p align="center"><image src="endrem:item/nether_eye" tw="16" th="16" indent="4"/> <image src="endrem:item/lost_eye" tw="16" th="16" indent="4"/> <image src="endrem:item/black_eye" tw="16" th="16" indent="4"/> <image src="endrem:item/exotic_eye" tw="16" th="16" indent="4"/></p>
+      <p align="center"><image src="endrem:item/evil_eye" tw="16" th="16" indent="4"/> <image src="endrem:item/cursed_eye" tw="16" th="16" indent="4"/> <image src="endrem:item/undead_eye" tw="16" th="16" indent="4"/> <image src="endrem:item/old_eye" tw="16" th="16" indent="4"/></p>
+      <!-- TODO: the original had black_eye twice (row 1 and row 3). Row 3 now has 3 eyes; add the 12th eye here once the id is confirmed. -->
+      <p align="center"><image src="endrem:item/cryptic_eye" tw="16" th="16" indent="4"/> <image src="endrem:item/corrupted_eye" tw="16" th="16" indent="4"/> <image src="endrem:item/cold_eye" tw="16" th="16" indent="4"/></p>
+    </section>
+    <section id="ExtraInfo">
+      <page_title>
+        <title>The Heart of Contentment</title>
+      </page_title>
+      <p space="8">At the end of every road lies the Heart of Contentment, an artifact forged from fragments strewn across the dimensions and the land.</p>
+      <p space="8">It is fabled to unite the world through humanity's greatest strength: hope.</p>
+    </section>
+  </chapter>
+</book>

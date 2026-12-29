@@ -1,0 +1,10 @@
+{
+	musicDelayLength2: "SONGPACK_DEFAULT",
+	musicSwitchSpeed2: "SONGPACK_DEFAULT",
+	debugModeEnabled: true,
+	loadedUserSongpack: "Boundless Music Pack",
+	blacklistedDimensions: [],
+	savedHomePositions: {},
+	soundsMuteMusic: [],
+	hasForcedInitialVolume: true
+}

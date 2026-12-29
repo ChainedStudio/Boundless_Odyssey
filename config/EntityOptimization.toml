@@ -1,0 +1,5 @@
+[general]
+	#Approximate number of mobs at which they will stop moving and reacting to anything. They will also start to disappear if the function is enabled
+	maxEntitiesOnServer = 1666
+	#If true - entities will disappear when the maximum number is reached
+	enabledEntityKilling = true

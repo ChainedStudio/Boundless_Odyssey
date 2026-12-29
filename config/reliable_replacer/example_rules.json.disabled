@@ -1,0 +1,41 @@
+[
+  {
+    "_comment_description": "BASIC SETTINGS: What to replace and what to replace it with.",
+    "inputs": [
+      "minecraft:cobblestone",
+      "minecraft:stone_bricks"
+    ],
+    "output": "minecraft:mossy_cobblestone",
+
+    "_comment_logic": "ADVANCED LOGIC: How the replacement behaves.",
+    "keep_states": true,
+    "retrogen": true,
+    "player_blocks": true,
+    "keep_nbt": true,
+
+    "_comment_filters": "FILTERS: The rule only runs if ALL these match.",
+    "biomes": [
+      "minecraft:jungle",
+      "minecraft:sparse_jungle"
+    ],
+    "dimensions": [
+      "minecraft:overworld"
+    ],
+    "structures": [
+      "minecraft:jungle_pyramid"
+    ]
+
+    "_comment_coords": "COORDINATES: Supports absolute numbers or worldspawn relative values.",
+    "min_y": "60",
+    "max_y": "100",
+    "min_x": "spawn-500",
+    "max_x": "spawn+500",
+    "min_z": "spawn-500",
+    "max_z": "spawn+500",
+
+    "_comment_exclusion": "EXCLUSIONS: If the 'not' block matches, the rule is SKIPPED.",
+    "not": {
+      "biomes": ["minecraft:river"]
+    }
+  }
+]

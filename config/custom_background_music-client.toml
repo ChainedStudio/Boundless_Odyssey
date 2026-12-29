@@ -1,0 +1,12 @@
+["Music HUD Settings"]
+	show_hud = true
+	show_hud_icons = true
+	# Default: 10
+	# Range: 0 ~ 4000
+	hud_x = 10
+	# Default: 10
+	# Range: 0 ~ 4000
+	hud_y = 10
+	hud_text_color = "FFFFFF"
+	push_volume_past_100 = false
+	show_background = false

@@ -1,0 +1,23 @@
+[General]
+	"Chance of being teleported to the Otherside upon respawn, % [default=15]" = 15.0
+	"Amount of time every day adds to the basic Otheside timer, seconds [default=60]" = 60.0
+	"Basic time of the Otherside timer, seconds [default=60]" = 60.0
+	"Duration of the Reality Rift, seconds [default=60]" = 60.0
+	"Does the timer reset when player dies in the Otherside? [default=false]" = false
+	"Duration of Soul Release effect upon teleporting to the Otherside, seconds [default=15]" = 15.0
+
+[Entities]
+	"Amount of time Wanderer needs to calm down, seconds [default=20]" = 20.0
+	"Amount of time Wanderer needs to get angry when player is near, seconds [default=5]" = 5.0
+	"Chance for the Otherside entity to drop Mortal Essence, % [default=10]" = 10.0
+	"Minimum amount of time Ghost exists after spawning, seconds [default=30]" = 30.0
+	"Maximum amount of time Ghost exists after spawning, seconds [default=180]" = 180.0
+
+[Items]
+	"Chance for Watcher's Eye to give Nausea when consumed, % [default=50]" = 50.0
+	"Duration of Night Vision effect obtained from eating Watcher's Eye, seconds [default=30]" = 30.0
+	"Duration of Night Vision effect obtained from eating Watcher's Eye Stew, seconds [default=60]" = 60.0
+
+[Other]
+	"Welcoming message [default=true]" = true
+	"Welcoming message cooldown, minutes [default=60]" = 60.0

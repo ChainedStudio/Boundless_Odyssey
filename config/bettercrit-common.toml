@@ -1,0 +1,15 @@
+[title]
+	#Should critical hits be enabled?
+	enableCrits = true
+	#Multiplier by which a successful crit knockback is multiplied by?
+	# Default: 2.0
+	# Range: 1.0 ~ 32767.0
+	critMultiplier = 2.0
+	#Cap of consecutive critical hits
+	# Default: 3
+	# Range: 1 ~ 32767
+	maxHits = 3
+	#How many ticks should a entity be stunned for
+	# Default: 20
+	# Range: 1 ~ 32767
+	stunTicks = 20

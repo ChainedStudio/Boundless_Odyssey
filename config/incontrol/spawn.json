@@ -1,0 +1,9 @@
+[
+      {
+        "phase": "3day_phase",
+        "mob": ["minecraft:zombie","minecraft:creeper","minecraft:skeleton","minecraft:spider","minecraft:husk","minecraft:witch","minecraft:drowned","minecraft:cave_spider"],
+        "when": "onjoin",
+        "result": "deny"
+      }
+    
+]

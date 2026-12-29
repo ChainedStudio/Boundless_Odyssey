@@ -1,0 +1,9 @@
+[
+    {
+      "name": "3day_phase",
+      "conditions": {
+          "maxdaycount": 3
+      }
+    }
+   
+]

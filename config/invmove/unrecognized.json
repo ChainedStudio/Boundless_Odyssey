@@ -1,0 +1,16 @@
+{
+  "allowMovement": {
+    "dev.gigaherz.guidebook.guidebook.client.GuidebookScreen": true,
+    "dev.latvian.mods.kubejs.client.KubeJSErrorScreen": true,
+    "dev.ftb.mods.ftblibrary.ui.ScreenWrapper": true,
+    "sk.alloy_smelter.screen.ForgeControllerScreen": true,
+    "org.essentials.custom_background_music.MusicGuiScreen": true,
+    "dev.isxander.yacl3.gui.YACLScreen": true,
+    "punchy.client.tuning.TuningWorkbenchScreen": true,
+    "punchy.client.config.PunchyConfigScreen": true
+  },
+  "hideBackground": {
+    "dev.gigaherz.guidebook.guidebook.client.GuidebookScreen": true,
+    "sk.alloy_smelter.screen.ForgeControllerScreen": true
+  }
+}

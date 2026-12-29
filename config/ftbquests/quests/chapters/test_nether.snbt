@@ -1,0 +1,374 @@
+{
+	consume_items: false
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "test_nether"
+	group: "2916BFEDBA5426DB"
+	id: "38E8106BC5446C71"
+	images: [{
+		height: 1.0d
+		id: "2A4AEBCF73DD29C8"
+		image: "kubejs:textures/quests/image.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: 7.0d
+		y: -1.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3F8D0B2628ED63BB"]
+			id: "3000624E8374AC1F"
+			rewards: [{
+				id: "369AC702AF6DBFD0"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "2E7BB570181D705D"
+				item: { count: 1, id: "nether_remastered:seal_piece_2" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2819D1FF196EA902"]
+			id: "0899F213D132A1E8"
+			rewards: [{
+				id: "0D0C48A6C9A45535"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "54161885344EA4CD"
+				item: { count: 1, id: "nether_remastered:seal_piece_4" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["567E1C1E44B05909"]
+			id: "229612072EFADBF1"
+			rewards: [{
+				id: "332E35D73CAD660A"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "6F63F4786C400848"
+				item: { count: 1, id: "nether_remastered:seal_piece_3" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["546DE85C8709768C"]
+			id: "5473380377E7B80B"
+			rewards: [{
+				id: "7F0A1439A96C78A7"
+				type: "xp_levels"
+				xp_levels: 2
+			}]
+			tasks: [{
+				id: "01B2E6F9BCAE609E"
+				item: { count: 1, id: "nether_remastered:seal_piece_1" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["40AECB3A3CA36E20"]
+			id: "426DE26DEB829E44"
+			rewards: [
+				{
+					count: 32
+					id: "0A4B556BDAE0543D"
+					item: {
+						count: 1
+						id: "minecraft:obsidian"
+					}
+					type: "item"
+				}
+				{
+					id: "63D23BBA3EC19FDE"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				id: "52341D069C7EBCFA"
+				item: { count: 1, id: "nether_remastered:seal_crystal" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"5473380377E7B80B"
+				"426DE26DEB829E44"
+				"0899F213D132A1E8"
+				"229612072EFADBF1"
+				"3000624E8374AC1F"
+				"51C9866AF701DA55"
+			]
+			hide_dependency_lines: false
+			hide_lock_icon: true
+			hide_until_deps_complete: true
+			id: "181B5775DC9137E7"
+			rewards: [
+				{
+					count: 4
+					id: "46A4306CFED58109"
+					item: {
+						count: 1
+						id: "minecraft:blaze_rod"
+					}
+					type: "item"
+				}
+				{
+					id: "47C7E85A4F026B56"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			tasks: [{
+				id: "451B33BDF8046834"
+				item: { count: 1, id: "nether_remastered:seal_of_the_underworld_item" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			id: "24C0D5F2CB7C2471"
+			tasks: [{
+				icon: {
+					components: {
+						"ftbquests:icon": "minecraft:textures/mob_effect/raid_omen.png"
+					}
+					id: "ftbquests:custom_icon"
+				}
+				id: "3B074B006B0027C2"
+				structure: "minecraft:mansion"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			id: "17BA4957FD5B9B06"
+			tasks: [{
+				icon: {
+					id: "minecraft:ominous_bottle"
+				}
+				id: "3B81D3E741B80413"
+				structure: "minecraft:pillager_outpost"
+				type: "structure"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4DA6B2BDCE13939A"]
+			id: "51C9866AF701DA55"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "7105AF19A3C99B50"
+				item: { count: 1, id: "nether_remastered:bottled_nether_essence" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["17BA4957FD5B9B06"]
+			id: "2819D1FF196EA902"
+			tasks: [{
+				entity: "minecraft:pillager"
+				id: "106D7FBFF866E052"
+				type: "kill"
+				value: 5L
+			}]
+			x: 5.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["24C0D5F2CB7C2471"]
+			id: "567E1C1E44B05909"
+			tasks: [{
+				entity: "minecraft:evoker"
+				id: "08F21FF4D6A286D8"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2486B8C046DC6384"]
+			id: "1DF1B18D23DF89EB"
+			tasks: [
+				{
+					id: "4EE4F0F3D7822EDD"
+					structure: "minecraft:ocean_ruin_cold"
+					type: "structure"
+				}
+				{
+					id: "2965F9CF8BB1B0F4"
+					structure: "minecraft:ocean_ruin_warm"
+					type: "structure"
+				}
+			]
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			id: "2486B8C046DC6384"
+			tasks: [{
+				id: "12CD3695C5296E01"
+				item: { count: 1, id: "minecraft:brush" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["32A1C3D62E5C5CAE"]
+			id: "7C57F6770FA88F1A"
+			tasks: [{
+				count: 2L
+				id: "4227D70C84180271"
+				item: { count: 1, id: "minecraft:crying_obsidian" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.5d
+		}
+		{
+			id: "32A1C3D62E5C5CAE"
+			tasks: [{
+				icon: {
+					id: "phantasm:polished_obsidian_bricks"
+				}
+				id: "108A8166623E17F7"
+				structure: "#minecraft:ruined_portal"
+				type: "structure"
+			}]
+			x: 3.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["181B5775DC9137E7"]
+			hide_until_deps_complete: true
+			id: "1DF1C2D54BB86994"
+			rewards: [{
+				id: "0BE4E40B3825C3D4"
+				item: {
+					components: {
+						"ftbquests:missing_item": "simplehats:fakefire"
+					}
+					count: 1
+					id: "ftbquests:missing_item"
+				}
+				type: "item"
+			}]
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "099A44E7D4BB8781"
+				type: "dimension"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			id: "3F8D0B2628ED63BB"
+			tasks: [{
+				entity: "minecraft:witch"
+				id: "357801A7F3F49138"
+				type: "kill"
+				value: 10L
+			}]
+			x: 5.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0F906C68E0BE965E"]
+			id: "546DE85C8709768C"
+			tasks: [{
+				icon: {
+					id: "minecraft:chest_minecart"
+				}
+				id: "7C6506254DFD3CB7"
+				observation_type: "entity_type"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:chest_minecart"
+				type: "observation"
+			}]
+			x: 0.5d
+			y: -3.5d
+		}
+		{
+			icon: {
+				id: "minecraft:rail"
+			}
+			id: "0F906C68E0BE965E"
+			tasks: [{
+				id: "2E55BC129C0E9D73"
+				structure: "minecraft:mineshaft"
+				type: "structure"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["7C57F6770FA88F1A"]
+			id: "4DA6B2BDCE13939A"
+			tasks: [{
+				count: 4L
+				id: "301A0AC7DAFB9EAD"
+				item: { count: 1, id: "nether_remastered:obsidian_infused_bottle" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1DF1B18D23DF89EB"]
+			id: "40AECB3A3CA36E20"
+			tasks: [
+				{
+					icon: {
+						id: "minecraft:suspicious_gravel"
+					}
+					id: "1D4219B72A0DE496"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:suspicious_gravel"
+					type: "observation"
+				}
+				{
+					icon: {
+						id: "minecraft:suspicious_sand"
+					}
+					id: "0944ADA83DAA50F9"
+					observation_type: "block"
+					observe_type: 0
+					timer: 0L
+					to_observe: "minecraft:suspicious_sand"
+					type: "observation"
+				}
+			]
+			x: 2.0d
+			y: -4.5d
+		}
+	]
+}
